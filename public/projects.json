@@ -1,0 +1,197 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "AI Finance Platform",
+      "description": "Intelligent financial advisory platform with machine learning models for stock prediction and investment insights. Features real-time financial analysis, goal management, and AI-powered chat advisor.",
+      "technologies": ["Python", "Streamlit", "Machine Learning", "SQLite", "Pandas", "Scikit-learn"],
+      "category": "Machine Learning",
+      "image": "finance",
+      "features": [
+        "Stock price prediction using ML models",
+        "AI Financial Advisor Chat",
+        "Financial Analysis & Insights",
+        "Goal Management System",
+        "Data Input & Management"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Brain Tumor Detection System",
+      "description": "Advanced CNN-based medical imaging system for detecting brain tumors from MRI scans. Achieves high accuracy in classifying glioma, meningioma, pituitary tumors, and normal cases.",
+      "technologies": ["Python", "Deep Learning", "CNN", "TensorFlow/Keras", "Image Processing"],
+      "category": "Deep Learning",
+      "image": "medical",
+      "features": [
+        "Multi-class tumor classification",
+        "CNN architecture implementation",
+        "Medical image preprocessing",
+        "High accuracy predictions"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Car EMI Calculator",
+      "description": "Modern web application for calculating car loan EMIs with detailed breakdowns. Features responsive design, real-time calculations, and deployment-ready configuration.",
+      "technologies": ["React", "Node.js", "JavaScript", "Nginx", "PM2"],
+      "category": "Web Development",
+      "image": "calculator",
+      "features": [
+        "Real-time EMI calculations",
+        "Responsive design",
+        "Production deployment setup",
+        "Health check monitoring"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Cloudburst Detection System",
+      "description": "Machine learning approach to precipitation classification for predicting cloudburst events. Uses data analysis and classification algorithms for weather prediction.",
+      "technologies": ["Python", "Machine Learning", "Jupyter Notebook", "Data Analysis", "Pandas"],
+      "category": "Machine Learning",
+      "image": "weather",
+      "features": [
+        "Precipitation classification",
+        "Weather data analysis",
+        "ML-based prediction models"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "CropAI - Agricultural Intelligence",
+      "description": "Comprehensive agricultural platform featuring crop recommendation system and plant disease identification. Includes web interface and AI-powered recommendations.",
+      "technologies": ["Python", "Machine Learning", "Flask", "Image Processing", "Web Development"],
+      "category": "AI/ML",
+      "image": "agriculture",
+      "features": [
+        "Crop recommendation system",
+        "Plant disease identification",
+        "Web-based interface",
+        "Multi-service architecture"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Hospital Management System",
+      "description": "Full-stack hospital management solution with patient records, appointments, billing, and staff management. Includes comprehensive testing and documentation.",
+      "technologies": ["React", "Node.js", "Express", "Database", "Playwright", "Jest"],
+      "category": "Full-Stack",
+      "image": "hospital",
+      "features": [
+        "Patient management",
+        "Appointment scheduling",
+        "Billing system",
+        "Staff management",
+        "Automated testing"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Library Management System",
+      "description": "Complete library management solution for managing books, members, transactions, and inventory. Features both frontend and backend components.",
+      "technologies": ["React", "Node.js", "Express", "Database", "REST API"],
+      "category": "Full-Stack",
+      "image": "library",
+      "features": [
+        "Book catalog management",
+        "Member management",
+        "Transaction tracking",
+        "Inventory control"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "OCR Medicine Verification",
+      "description": "Advanced OCR application for medicine verification with pharmacy finder functionality. Includes cross-platform voice setup and medicine verification features.",
+      "technologies": ["Python", "OCR", "Computer Vision", "Voice Recognition", "Flask"],
+      "category": "Computer Vision",
+      "image": "ocr",
+      "features": [
+        "Medicine text recognition",
+        "Pharmacy finder",
+        "Voice input support",
+        "Cross-platform compatibility"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Restaurant Website",
+      "description": "Full-featured restaurant website with menu management, reservations, and online ordering. Modern UI with backend API integration.",
+      "technologies": ["React", "Node.js", "Express", "Database", "REST API"],
+      "category": "Full-Stack",
+      "image": "restaurant",
+      "features": [
+        "Menu display",
+        "Reservation system",
+        "Online ordering",
+        "Admin dashboard"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Sentiment Analysis Service",
+      "description": "Real-time sentiment analysis service with dataset integration. Features client-server architecture with comprehensive testing capabilities.",
+      "technologies": ["Node.js", "Express", "NLP", "Machine Learning", "REST API"],
+      "category": "NLP",
+      "image": "sentiment",
+      "features": [
+        "Real-time sentiment analysis",
+        "Dataset integration",
+        "API service",
+        "Comprehensive testing"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Online Book Management",
+      "description": "Digital book management platform for organizing and managing book collections online. Features user-friendly interface and robust backend.",
+      "technologies": ["React", "Node.js", "Express", "Database"],
+      "category": "Full-Stack",
+      "image": "books",
+      "features": [
+        "Book cataloging",
+        "User management",
+        "Search functionality",
+        "Rating system"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Test Automation Framework",
+      "description": "Comprehensive test automation solutions for web applications using Selenium. Includes both Java and Python implementations with Page Object Model pattern.",
+      "technologies": ["Selenium", "Java", "Python", "TestNG", "Pytest", "Page Object Model"],
+      "category": "Test Automation",
+      "image": "testing",
+      "features": [
+        "Cross-browser testing",
+        "Page Object Model",
+        "Test reporting",
+        "Screenshot capture",
+        "Multiple framework support"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Learning Management System",
+      "description": "Complete LMS platform for managing courses, students, and educational content. Features modern UI and comprehensive backend services.",
+      "technologies": ["React", "Node.js", "Express", "Database"],
+      "category": "Full-Stack",
+      "image": "lms",
+      "features": [
+        "Course management",
+        "Student enrollment",
+        "Content delivery",
+        "Progress tracking"
+      ]
+    }
+  ],
+  "skills": {
+    "frontend": ["React", "JavaScript", "HTML5", "CSS3", "Responsive Design"],
+    "backend": ["Node.js", "Express", "Python", "Flask", "REST API"],
+    "databases": ["SQLite", "MongoDB", "MySQL", "Database Design"],
+    "machineLearning": ["TensorFlow", "Keras", "Scikit-learn", "Pandas", "NumPy", "CNN", "NLP"],
+    "tools": ["Git", "Docker", "Nginx", "PM2", "Selenium", "Playwright", "Jest"],
+    "other": ["OCR", "Computer Vision", "Image Processing", "Data Analysis", "Test Automation"]
+  }
+}
+
